@@ -36,3 +36,22 @@ img {
 button {
   font: inherit;
 }
+
+ul,
+ol {
+  list-style: none;
+}
+
+input,
+textarea,
+select,
+button {
+  font: inherit;
+  color: inherit;
+}
+ul,
+ol {
+  list-style: none; 
+  margin: 0;        
+  padding: 0;        
+}
